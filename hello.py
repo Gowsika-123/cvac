@@ -1,2 +1,2 @@
 print("Hello GitHub")
-print("My first commit")
+print("it's ok to not to be okey")
