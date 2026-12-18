@@ -1,2 +1,2 @@
-print("Hello GitHub")
+print("Hello ")
 print("it's ok to not to be okey")
